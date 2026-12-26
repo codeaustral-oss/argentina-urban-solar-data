@@ -1,0 +1,8 @@
+code,name_es,name_en,max_height_m,max_setback_floors,suggested_ground_floor_m,suggested_typical_floor_m,estimated_body_floors,estimated_total_floors,min_buildable_band_m,typical_urban_context,calculator_url
+CA,Corredor Alto,High Corridor,38,2,3.6,2.8,13,15,16,Major avenues and high-density urban corridors,https://www.argentina3d.com/calculadoras/codigo-urbanistico-caba
+CM,Corredor Medio,Medium Corridor,31.2,2,3.4,2.8,10,12,16,Neighborhood avenues with mid-to-high scale residential buildings,https://www.argentina3d.com/calculadoras/codigo-urbanistico-caba
+USAA,Unidad de Sustentabilidad de Altura Alta,High Height Sustainability Unit,22.8,2,3.2,2.8,8,10,16,"Consolidated urban fabric, typically 7-8 body floors plus setbacks",https://www.argentina3d.com/calculadoras/codigo-urbanistico-caba
+USAM,Unidad de Sustentabilidad de Altura Media,Medium Height Sustainability Unit,17.2,1,3.2,2.8,6,7,16,"Mid-scale residential streets, typically 5-6 body floors plus 1 setback",https://www.argentina3d.com/calculadoras/codigo-urbanistico-caba
+USAB2,Unidad de Sustentabilidad de Altura Baja 2,Low Height Sustainability Unit 2,14.6,1,3,2.8,5,6,16,Low-to-mid residential fabric up to 14.6 m base height,https://www.argentina3d.com/calculadoras/codigo-urbanistico-caba
+USAB1,Unidad de Sustentabilidad de Altura Baja 1,Low Height Sustainability Unit 1,12,0,3,2.8,4,4,16,Low-density residential neighborhoods up to 12.0 m,https://www.argentina3d.com/calculadoras/codigo-urbanistico-caba
+USAB0,Unidad de Sustentabilidad de Altura Baja 0,Low Height Sustainability Unit 0,9,0,3,2.8,3,3,16,Low-rise houses and small residential complexes up to 9.0 m,https://www.argentina3d.com/calculadoras/codigo-urbanistico-caba

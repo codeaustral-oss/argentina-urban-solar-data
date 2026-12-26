@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0.0",
+  "dataset": "argentina-m2-homologados-factors",
+  "title": "Argentina Real-Estate Weighted Area (Metros Cuadrados Homologados) Standard Reference Factors",
+  "jurisdiction": "Argentina",
+  "license": "MIT",
+  "publisher": {
+    "name": "Argentina 3D",
+    "organization": "CodeAustral",
+    "url": "https://www.argentina3d.com/",
+    "calculator_url": "https://www.argentina3d.com/calculadoras/metros-homologados",
+    "glossary_url": "https://www.argentina3d.com/glosario/metros-cuadrados-homologados"
+  },
+  "formula": "m2_homologados = cubierto * 1.00 + semicubierto * 0.50 + balcon * 0.33 + terraza_patio * 0.20",
+  "standard_factors": {
+    "cubierto": {
+      "factor": 1,
+      "percent": 100,
+      "label_es": "Superficie cubierta",
+      "label_en": "Enclosed indoor area",
+      "typical_range": [
+        1,
+        1
+      ],
+      "notes": "Fully roofed and enclosed livable floor area; baseline 100% weight."
+    },
+    "semicubierto": {
+      "factor": 0.5,
+      "percent": 50,
+      "label_es": "Superficie semicubierta (galería, logia o balcón techado)",
+      "label_en": "Semi-covered area (roofed gallery or covered balcony)",
+      "typical_range": [
+        0.45,
+        0.55
+      ],
+      "notes": "Roofed space open on at least one side."
+    },
+    "balcon": {
+      "factor": 0.33,
+      "percent": 33,
+      "label_es": "Balcón descubierto",
+      "label_en": "Uncovered balcony",
+      "typical_range": [
+        0.25,
+        0.35
+      ],
+      "notes": "Uncovered projecting or recessed balcony."
+    },
+    "terraza_patio": {
+      "factor": 0.2,
+      "percent": 20,
+      "label_es": "Terraza o patio descubierto",
+      "label_en": "Uncovered terrace or patio",
+      "typical_range": [
+        0.1,
+        0.25
+      ],
+      "notes": "Appraisers often reduce large terraces or ground-floor patios toward 10%–15%."
+    }
+  },
+  "optional_complements": {
+    "baulera": {
+      "default_factor": 0.5,
+      "percent": 50,
+      "notes": "Only include when bundled in the asking price; set to 0 if priced separately."
+    },
+    "cochera": {
+      "default_factor": 0.5,
+      "percent": 50,
+      "notes": "Commonly valued as a separate unit in Argentina; include only when bundled into total price."
+    }
+  },
+  "worked_example": {
+    "note": "Illustrative round numbers only (not a market price quote).",
+    "inputs_m2": {
+      "cubierto": 60,
+      "semicubierto": 8,
+      "balcon": 6,
+      "terraza_patio": 15
+    },
+    "total_real_m2": 89,
+    "homologated_m2": 68.98,
+    "illustrative_price_usd": 150000,
+    "usd_per_m2_cubierto": 2500,
+    "usd_per_m2_homologado": 2174.54,
+    "difference_pct": -13.02
+  },
+  "disclaimer": "Market valuation conventions in Argentina (referencing Tribunal de Tasaciones and real-estate broker boards) are non-statutory guidelines. A licensed appraiser or broker adjusts weights by building quality, floor, orientation, neighborhood, and usable outdoor layout.",
+  "disclaimer_es": "Estos coeficientes son referencias habituales de tasación en Argentina (como los criterios del Tribunal de Tasaciones y colegios de corredores) y no son obligatorios por ley. Un tasador o corredor matriculado ajusta cada porcentaje según calidad constructiva, ubicación y aprovechamiento real."
+}
