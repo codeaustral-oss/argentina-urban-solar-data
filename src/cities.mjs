@@ -1,5 +1,5 @@
 /**
- * Open geographic gazetteer of 58 urban plazas covering all 24 jurisdictions
+ * Open geographic gazetteer of 61 urban plazas covering all 24 jurisdictions
  * of the Argentine Republic (23 provinces + Ciudad Autónoma de Buenos Aires).
  *
  * Coordinates are WGS84 decimal degrees (latitude negative South, longitude negative West).
@@ -33,7 +33,7 @@ export const ARGENTINA_24_JURISDICTIONS = [
   "Tucumán",
 ];
 
-export const ARGENTINA_58_CITIES = [
+export const ARGENTINA_61_CITIES = [
   { slug: "caba", name: "CABA", province: "Ciudad Autónoma de Buenos Aires", region: "CABA", lat: -34.6037, lon: -58.3816 },
   { slug: "palermo-caba", name: "Palermo", province: "Ciudad Autónoma de Buenos Aires", region: "CABA", lat: -34.5818, lon: -58.4265 },
   { slug: "belgrano-caba", name: "Belgrano y Núñez", province: "Ciudad Autónoma de Buenos Aires", region: "CABA", lat: -34.5614, lon: -58.4563 },
@@ -92,4 +92,10 @@ export const ARGENTINA_58_CITIES = [
   { slug: "quilmes-avellaneda-zona-sur", name: "Quilmes, Avellaneda y Bernal", province: "Buenos Aires", region: "GBA y Provincia de Buenos Aires", lat: -34.7206, lon: -58.2546 },
   { slug: "moron-ituzaingo-zona-oeste", name: "Morón, Ituzaingó y Parque Leloir", province: "Buenos Aires", region: "GBA y Provincia de Buenos Aires", lat: -34.6584, lon: -58.6536 },
   { slug: "rio-cuarto-villa-maria", name: "Río Cuarto y Villa María", province: "Córdoba", region: "Centro", lat: -33.1232, lon: -64.3493 },
+  { slug: "general-san-martin-buenos-aires", name: "General San Martín", province: "Buenos Aires", region: "GBA y Provincia de Buenos Aires", lat: -34.5775, lon: -58.5382 },
+  { slug: "parana-entre-rios", name: "Paraná", province: "Entre Ríos", region: "Centro", lat: -31.733, lon: -60.5298 },
+  { slug: "resistencia-chaco", name: "Resistencia", province: "Chaco", region: "NOA y NEA", lat: -27.4509, lon: -58.986 },
 ];
+
+/** Backwards-compatible 58-city slice from v1.0.0. */
+export const ARGENTINA_58_CITIES = ARGENTINA_61_CITIES.slice(0, 58);

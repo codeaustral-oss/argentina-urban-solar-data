@@ -1,7 +1,7 @@
 {
   "name": "argentina-urban-solar-data",
-  "version": "1.0.0",
-  "description": "Open MIT CSV/JSON solar radiation, shadow multipliers (58 cities / 24 jurisdictions), CABA Ley 6.776 CUR reference & CAMARCO CAC formulas for Argentina — by Argentina 3D.",
+  "version": "1.1.0",
+  "description": "Open MIT CSV/JSON solar radiation, shadow multipliers (61 cities / 24 jurisdictions), CABA Ley 6.776 CUR reference & CAMARCO CAC formulas for Argentina — by Argentina 3D (CodeAustral).",
   "type": "module",
   "main": "./src/solar.mjs",
   "exports": {
@@ -21,9 +21,13 @@
     "real-estate",
     "open-data",
     "caba",
-    "proptech"
+    "proptech",
+    "camarco-cac"
   ],
-  "author": "Argentina 3D / CodeAustral",
+  "author": {
+    "name": "Gerardo Salazar (CodeAustral / Argentina 3D)",
+    "url": "https://www.argentina3d.com/"
+  },
   "license": "MIT",
   "homepage": "https://www.argentina3d.com/",
   "repository": {

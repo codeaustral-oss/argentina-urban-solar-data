@@ -127,7 +127,9 @@ test("facadeSunHours honors North/South winter asymmetry and front/rear symmetry
   assert.ok(Math.abs(northWinter.peakAltitudeDeg - 31.95) < 0.1, `peak=${northWinter.peakAltitudeDeg}`);
 });
 
-/* 2. 58 Argentine cities & 24 jurisdictions */
+/* 2. 61 Argentine cities (+ 58-city v1.0.0 mirror) & 24 jurisdictions */
+const solar61Json = JSON.parse(readFileSync(resolve(DATA_DIR, "argentina-solar-61-cities.json"), "utf8"));
+const solar61Csv = parseCsv(readFileSync(resolve(DATA_DIR, "argentina-solar-61-cities.csv"), "utf8"));
 const solarJson = JSON.parse(readFileSync(resolve(DATA_DIR, "argentina-solar-58-cities.json"), "utf8"));
 const solarCsv = parseCsv(readFileSync(resolve(DATA_DIR, "argentina-solar-58-cities.csv"), "utf8"));
 
@@ -149,14 +151,28 @@ const EXPECTED_SOLAR_COLS = [
   "calculator_url",
 ];
 
-test("argentina-solar-58-cities contains exactly 58 unique cities", () => {
+test("argentina-solar-61-cities contains 61 unique cities and preserves 58-city v1.0.0 mirror", () => {
+  assert.equal(solar61Json.cities.length, 61);
+  assert.equal(solar61Json.coverage.cities_count, 61);
+  assert.equal(solar61Csv.records.length, 61);
+  assert.deepEqual(solar61Csv.headers, EXPECTED_SOLAR_COLS);
+  assert.equal(new Set(solar61Json.cities.map((c) => c.slug)).size, 61, "Duplicate city slug in 61-city dataset");
+
   assert.equal(solarJson.cities.length, 58);
   assert.equal(solarJson.coverage.cities_count, 58);
   assert.equal(solarCsv.records.length, 58);
   assert.deepEqual(solarCsv.headers, EXPECTED_SOLAR_COLS);
+  assert.equal(new Set(solarJson.cities.map((c) => c.slug)).size, 58, "Duplicate city slug detected");
+});
 
-  const slugs = new Set(solarJson.cities.map((c) => c.slug));
-  assert.equal(slugs.size, 58, "Duplicate city slug detected");
+test("argentina-solar-61-cities JSON and CSV have 100% row & field parity", () => {
+  for (let i = 0; i < solar61Json.cities.length; i++) {
+    const j = solar61Json.cities[i];
+    const c = solar61Csv.records[i];
+    for (const col of EXPECTED_SOLAR_COLS) {
+      assert.equal(String(j[col]), c[col], `61-city CSV/JSON mismatch at row ${i} (${j.slug}), col ${col}`);
+    }
+  }
 });
 
 test("all 24 Argentine jurisdictions (23 provinces + CABA) are represented", () => {
@@ -224,7 +240,8 @@ test("CABA CUR Ley 6.776 units match official reference heights, banda mínima, 
   assert.equal(cabaJson.units.length, 7);
   assert.equal(cabaCsv.records.length, 7);
   assert.equal(cabaJson.legal_framework.banda_minima_edificable_m, 16);
-  assert.equal(cabaJson.plusvalia_ley_6062.excess_area_factor, 0.8);
+  assert.equal(cabaJson.plusvalia_ley_6062.a1_factor, 0.8);
+  assert.match(cabaJson.plusvalia_ley_6062.formula, /0\.80 \* m2_cur - m2_codigo_anterior/);
   assert.match(cabaJson.disclaimer, /Ciudad 3D/i);
   assert.match(cabaJson.disclaimer, /architect/i);
 
@@ -263,14 +280,26 @@ test("camarco-cac-formula.md documents CAMARCO formula, disclaimer, and canonica
   assert.match(md, /Disclaimer/i);
 });
 
+test("CITATION.cff exists with valid author, version, license, and canonical URLs", () => {
+  const cff = readFileSync(resolve(ROOT, "CITATION.cff"), "utf8");
+  assert.match(cff, /cff-version:\s*1\.2\.0/);
+  assert.match(cff, /family-names:\s*Salazar/);
+  assert.match(cff, /given-names:\s*Gerardo/);
+  assert.match(cff, /https:\/\/www\.argentina3d\.com\//);
+  assert.match(cff, /salida-y-puesta-del-sol-argentina-2027/);
+});
+
 /* 5. Security / leak hygiene */
 test("no internal local paths or secrets appear in published files", () => {
   const filesToScan = [
     "README.md",
+    "CITATION.cff",
     "package.json",
     "src/solar.mjs",
     "src/cities.mjs",
     "scripts/generate.mjs",
+    "data/argentina-solar-61-cities.json",
+    "data/argentina-solar-61-cities.csv",
     "data/argentina-solar-58-cities.json",
     "data/argentina-solar-58-cities.csv",
     "data/caba-cur-ley-6776-units.json",

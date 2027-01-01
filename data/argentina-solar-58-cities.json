@@ -1,14 +1,19 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "dataset": "argentina-solar-58-cities",
-  "title": "Argentina Urban Solar Altitude, Shadow Multipliers & North-Facade Sun Hours (58 Cities / 24 Jurisdictions)",
+  "title": "Argentina Urban Solar Altitude, Shadow Multipliers & North-Facade Sun Hours (58 Cities / 24 Jurisdictions — v1.0.0 compatible)",
   "license": "MIT",
   "publisher": {
     "name": "Argentina 3D",
     "organization": "CodeAustral",
+    "author": "Gerardo Salazar",
     "url": "https://www.argentina3d.com/",
     "calculator_url": "https://www.argentina3d.com/calculadoras/asoleamiento-argentina",
-    "cities_hub_url": "https://www.argentina3d.com/ciudades"
+    "solar_calendar_2027_url": "https://www.argentina3d.com/guias/salida-y-puesta-del-sol-argentina-2027",
+    "cities_hub_url": "https://www.argentina3d.com/ciudades",
+    "documentation_url": "https://www.argentina3d.com/documentacion",
+    "changelog_url": "https://www.argentina3d.com/cambios",
+    "contact_url": "https://www.argentina3d.com/contacto"
   },
   "methodology": {
     "declination_model": "Cooper (1969): delta = 23.45 deg * sin(2*pi*(284 + dayOfYear)/365)",

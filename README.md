@@ -1,28 +1,34 @@
 # Argentina Urban Solar, Shadow Multipliers, CABA CUR (Ley 6.776) & CAMARCO CAC Open Data
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Coverage](https://img.shields.io/badge/Coverage-58%20Cities%20%7C%2024%20Jurisdictions-141414.svg)](data/argentina-solar-58-cities.csv)
+[![Coverage](https://img.shields.io/badge/Coverage-61%20Cities%20%7C%2024%20Jurisdictions-141414.svg)](data/argentina-solar-61-cities.csv)
 [![CABA CUR](https://img.shields.io/badge/CABA%20CUR-Ley%206.099%20%2F%206.776-595956.svg)](data/caba-cur-ley-6776-units.csv)
 [![Maintainer](https://img.shields.io/badge/Publisher-Argentina%203D-a83a22.svg)](https://www.argentina3d.com/)
 
-**EN:** Open, zero-dependency, MIT-licensed CSV/JSON datasets and pure ES module solar astronomy utilities covering **58 Argentine cities across all 24 jurisdictions** (23 provinces + CABA), **CABA Código Urbanístico (Ley 6.099 & Reforma Ley 6.776)** reference building heights and **Ley 6.062 Plusvalía**, standard Argentine **m² homologados** valuation weights, and **CAMARCO CAC** off-plan (*venta en pozo*) installment adjustment formulas — published and maintained by **[Argentina 3D](https://www.argentina3d.com/)** (CodeAustral).
+**EN:** Open, zero-dependency, MIT-licensed CSV/JSON datasets and pure ES module solar astronomy utilities covering **61 Argentine cities across all 24 jurisdictions** (23 provinces + CABA, with the v1.0.0 58-city slice preserved for compatibility), **CABA Código Urbanístico (Ley 6.099 & Reforma Ley 6.776)** reference building heights and **Ley 6.062 Plusvalía**, standard Argentine **m² homologados** valuation weights, and **CAMARCO CAC** off-plan (*venta en pozo*) installment adjustment formulas — published and maintained by **[Argentina 3D](https://www.argentina3d.com/)** (**CodeAustral**, founded by **[Gerardo Salazar](https://gerardo.work/)**).
 
-**ES:** Repositorio de datos abiertos (licencia MIT) en CSV, JSON y módulo ES sin dependencias con geometría solar y multiplicadores de sombra para **58 ciudades de las 24 jurisdicciones argentinas**, unidades de edificabilidad de referencia del **Código Urbanístico de CABA (Ley 6.099 y Reforma Ley 6.776)** y **Plusvalía Ley 6.062**, factores estándar de **metros cuadrados homologados** y documentación de la fórmula del **índice CAC de CAMARCO** — mantenido por **[Argentina 3D](https://www.argentina3d.com/)**.
+**ES:** Repositorio de datos abiertos (licencia MIT) en CSV, JSON y módulo ES sin dependencias con geometría solar y multiplicadores de sombra para **61 ciudades y zonas de las 24 jurisdicciones argentinas** (manteniendo además la versión compatible de 58 ciudades), unidades de edificabilidad de referencia del **Código Urbanístico de CABA (Ley 6.099 y Reforma Ley 6.776)** y **Plusvalía Ley 6.062**, factores estándar de **metros cuadrados homologados** y documentación de la fórmula del **índice CAC de CAMARCO** — mantenido por **[Argentina 3D](https://www.argentina3d.com/)** (**CodeAustral**, fundado por **[Gerardo Salazar](https://gerardo.work/)**).
 
 ---
 
-## Interactive Browser Calculators & Reference Hubs / Calculadoras y referencias online
+## Browser Calculators, 2027 Solar Calendar & Documentation / Calculadoras, calendario 2027 y documentación
 
-All tools run 100% client-side in the browser with no registration and no server upload:
+All calculators run 100% client-side in the browser with no registration and no server upload:
 
 - **[Argentina 3D — 3D Architectural Models & Walkthroughs](https://www.argentina3d.com/)** · Geo-located 3D building models and walkable interiors for Argentine developers, brokers, and architects.
-- **[Calculadora de Asoleamiento y Sombras en Argentina](https://www.argentina3d.com/calculadoras/asoleamiento-argentina)** · Interactive Southern Hemisphere sun-path SVG, hourly azimuths, shadow lengths, and front/rear facade sun hours for any Argentine latitude.
+- **[Calculadora de Asoleamiento y Sombras en Argentina](https://www.argentina3d.com/calculadoras/asoleamiento-argentina)** · Southern Hemisphere sun-path SVG, hourly azimuths, shadow lengths, and front/rear facade sun hours for any Argentine latitude.
+- **[Calendario de Salida y Puesta del Sol en Argentina 2027 (61 puntos)](https://www.argentina3d.com/guias/salida-y-puesta-del-sol-argentina-2027)** · Official Argentina clock time (UTC−3) sunrise, solar noon, sunset, daylight duration, and downloadable 2027 CSVs ([`argentina.csv`](https://www.argentina3d.com/datos/sol-2027/argentina.csv) · [`sombras-21-junio.csv`](https://www.argentina3d.com/datos/sol-2027/sombras-21-junio.csv)).
 - **[Calculadora del Código Urbanístico de CABA y Plusvalía (Ley 6.776 / Ley 6.062)](https://www.argentina3d.com/calculadoras/codigo-urbanistico-caba)** · Orientative floor count, buildable area, 16 m *banda mínima*, and UVA Plusvalía estimator with direct 3D envelope preview.
 - **[Calculadora de Cuotas en Pozo e Índice CAC (CAMARCO)](https://www.argentina3d.com/calculadoras/cuotas-pozo-cac)** · Exact CAMARCO installment update plus multi-month *venta en pozo* payment schedule (ARS/USD) and CSV export.
 - **[Calculadora de Metros Cuadrados Homologados](https://www.argentina3d.com/calculadoras/metros-homologados)** · Weighted area comparison (`USD/m² cubierto` vs `USD/m² homologado`) with editable valuation factors.
-- **[58 Plazas Inmobiliarias de las 24 Jurisdicciones de Argentina](https://www.argentina3d.com/ciudades)** · City-by-city urban planning context and local solar orientation notes.
-- **[Glosario Inmobiliario y Urbanístico Argentino](https://www.argentina3d.com/glosario)** · FOS, FOT, LFI, LIB, USAA/USAM/USAB, Plusvalía, CCA, índice CAC, m² homologados, and prefactibilidad.
+- **[61 Plazas Inmobiliarias de las 24 Jurisdicciones de Argentina](https://www.argentina3d.com/ciudades)** · City-by-city urban planning context and local solar orientation notes.
+- **[Glosario Inmobiliario y Urbanístico Argentino](https://www.argentina3d.com/glosario)** · FOS, FOT, LFI, LIB, USAA/USAM/USAB, Plusvalía, CCA, índice CAC, m² homologados, semipiso, and prefactibilidad.
 - **[Respuestas Técnicas y Preguntas Frecuentes](https://www.argentina3d.com/respuestas)** · Direct technical answers on urban codes, solar orientation, off-plan sales, and 3D architecture in Argentina.
+- **[Documentación técnica y guías de uso](https://www.argentina3d.com/documentacion)** · Full product specifications, supported plan formats (PDF, CAD, DWG/DXF, Revit, SketchUp), WhatsApp/portal sharing, Meta Quest WebXR, and QR cartel guides.
+- **[Registro de cambios (Changelog)](https://www.argentina3d.com/cambios)** · Dated engineering and product releases of Argentina 3D.
+- **[El estudio y metodología](https://www.argentina3d.com/estudio)** · 1:1 WGS84 modeling, OpenStreetMap + AWS Terrarium terrain, path-traced lighting, and open-data attributions.
+- **[Precios públicos](https://www.argentina3d.com/precios)** · Transparent fixed tiers with 12 months of hosting included (`Propiedad individual` from USD 490, `Edificio / Loteo` from USD 990, `Masterplan / Complejo` from USD 2,400).
+- **[Contacto y presupuestos](https://www.argentina3d.com/contacto)** · Project quote form and WhatsApp contact across all 24 Argentine jurisdictions.
 
 ---
 
@@ -30,8 +36,8 @@ All tools run 100% client-side in the browser with no registration and no server
 
 Argentina spans more than **30° of latitude** from Jujuy (`−24.19°`) to Ushuaia (`−54.80°`). A 24 m building casts a **26.4 m** noon shadow on June 21 in Jujuy, **38.4 m** in Buenos Aires, **50.4 m** in Bariloche, and **115.4 m** in Ushuaia.
 
-> Full 58-city / 24-jurisdiction dataset: [`data/argentina-solar-58-cities.csv`](data/argentina-solar-58-cities.csv) · [`data/argentina-solar-58-cities.json`](data/argentina-solar-58-cities.json)  
-> Interactive visualizer: **[asoleamiento-argentina](https://www.argentina3d.com/calculadoras/asoleamiento-argentina)**
+> Full 61-city / 24-jurisdiction dataset: [`data/argentina-solar-61-cities.csv`](data/argentina-solar-61-cities.csv) · [`data/argentina-solar-61-cities.json`](data/argentina-solar-61-cities.json) (v1.0.0 58-city mirror preserved in [`argentina-solar-58-cities.csv`](data/argentina-solar-58-cities.csv))  
+> Browser visualizer & 2027 clock-time calendar: **[asoleamiento-argentina](https://www.argentina3d.com/calculadoras/asoleamiento-argentina)** · **[salida-y-puesta-del-sol-argentina-2027](https://www.argentina3d.com/guias/salida-y-puesta-del-sol-argentina-2027)**
 
 | City / Plaza | Province | Latitude | Winter Noon (21 Jun) | Winter Shadow (m / m height) | Equinox Noon (21 Mar) | Summer Noon (21 Dec) | Summer Shadow (m / m height) | North Facade Sun (21 Jun) | North Facade Sun (21 Dec) |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -70,7 +76,7 @@ In Ciudad Autónoma de Buenos Aires, the Código Urbanístico (CUR) uses fixed m
 | `USAB0` | Unidad de Sustentabilidad de Altura Baja 0 | 9.0 m | 0 | 3 | 3 | 16 m |
 
 - **Buildable depth reference:** `profundidad_edificable = min(fondo_lote, max(16 m, LFI))`
-- **Plusvalía Urbana (Ley 6.062) reference formula:** `Plusvalía (UVA) = max(0, m²_CUR − m²_código_anterior) × 0.80 × Incidencia_UVA/m² × Alícuota_%`
+- **Plusvalía Urbana (Ley 6.062 Art. 19) reference formula:** `A = max(0, 0.80 × m²_CUR − m²_código_anterior)` (`A1 = 0.80 × m²_CUR`, `A2 = m²_Ley_449`), then `Plusvalía (UVA) = A × Incidencia_UVA/m² × Alícuota_%`
 
 ---
 
@@ -99,8 +105,10 @@ Full documentation covering CAMARCO's three series (*General*, *Materiales*, *Ma
 
 | File | Format | Description |
 | :--- | :---: | :--- |
-| [`data/argentina-solar-58-cities.csv`](data/argentina-solar-58-cities.csv) | CSV | 58 Argentine cities across all 24 jurisdictions with seasonal noon altitudes, shadow multipliers, and North-facade sun hours |
-| [`data/argentina-solar-58-cities.json`](data/argentina-solar-58-cities.json) | JSON | Full structured mirror of the 58-city dataset with methodology, 24-jurisdiction manifest, and disclaimer |
+| [`data/argentina-solar-61-cities.csv`](data/argentina-solar-61-cities.csv) | CSV | **Primary (v1.1.0):** 61 Argentine cities across all 24 jurisdictions with seasonal noon altitudes, shadow multipliers, and North-facade sun hours |
+| [`data/argentina-solar-61-cities.json`](data/argentina-solar-61-cities.json) | JSON | **Primary (v1.1.0):** Full structured mirror of the 61-city dataset with methodology, 24-jurisdiction manifest, and disclaimer |
+| [`data/argentina-solar-58-cities.csv`](data/argentina-solar-58-cities.csv) | CSV | Backwards-compatible v1.0.0 58-city slice |
+| [`data/argentina-solar-58-cities.json`](data/argentina-solar-58-cities.json) | JSON | Backwards-compatible v1.0.0 58-city JSON mirror |
 | [`data/caba-cur-ley-6776-units.csv`](data/caba-cur-ley-6776-units.csv) | CSV | CABA Código Urbanístico (`CA`, `CM`, `USAA`, `USAM`, `USAB2`, `USAB1`, `USAB0`) reference envelope parameters |
 | [`data/caba-cur-ley-6776-units.json`](data/caba-cur-ley-6776-units.json) | JSON | CABA CUR units plus 16 m *banda mínima* and Ley 6.062 Plusvalía formula reference |
 | [`data/argentina-m2-homologados-factors.json`](data/argentina-m2-homologados-factors.json) | JSON | Standard Argentine *m² homologados* weighting coefficients (`1.00`, `0.50`, `0.33`, `0.20`) and worked example |
@@ -116,7 +124,7 @@ Requires **Node.js 18+** (zero external dependencies):
 # Regenerate all CSV and JSON files deterministically from pure math + coordinates
 npm run generate
 
-# Run the full verification suite (58 cities, 24 jurisdictions, math accuracy, JSON/CSV parity)
+# Run the full verification suite (61 cities + 58-city mirror, 24 jurisdictions, math accuracy, JSON/CSV parity)
 npm test
 ```
 
@@ -164,7 +172,19 @@ console.log({
 
 ---
 
-## License & Attribution
+## About Argentina 3D (Verified Product & Public Pricing Facts)
 
-Published under the **[MIT License](LICENSE)** by **[Argentina 3D](https://www.argentina3d.com/)** (CodeAustral).  
-When citing or reusing these datasets, please link to `https://www.argentina3d.com/` or the relevant calculator under `https://www.argentina3d.com/calculadoras/`.
+**[Argentina 3D](https://www.argentina3d.com/)** is an architectural 3D web visualization studio operated online across all 24 Argentine jurisdictions by **[CodeAustral](https://codeaustral.com/)** (founded by **[Gerardo Salazar](https://gerardo.work/)**, with no public physical office). All plans are published at [`argentina3d.com/precios`](https://www.argentina3d.com/precios) with fixed public pricing independent of company size, payable via Stripe (1, 3, 6, or 12 installments, no sign-up required) or coordinated via WhatsApp, including 12 months of hosting and platform upgrades:
+
+| Tier | One-time (from) | 3 installments | 6 installments | 12 installments | Annual renewal | Walkable units |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Propiedad individual** | USD 490 | 3 × USD 175 (USD 525) | 6 × USD 90 (USD 540) | 12 × USD 47 (USD 564) | USD 95 / yr | 1 unit (house, apartment, or shop) |
+| **Edificio / Loteo** | USD 990 | 3 × USD 350 (USD 1,050) | 6 × USD 180 (USD 1,080) | 12 × USD 95 (USD 1,140) | USD 190 / yr | 3 distinct unit plans (+USD 190 extra plan) |
+| **Masterplan / Complejo** | USD 2,400 | 3 × USD 830 (USD 2,490) | 6 × USD 440 (USD 2,640) | 12 × USD 230 (USD 2,760) | USD 450 / yr | 8 distinct unit plans (+USD 190 extra plan) |
+
+---
+
+## License & Citation
+
+Published under the **[MIT License](LICENSE)** by **[Argentina 3D](https://www.argentina3d.com/)** (**CodeAustral** / **Gerardo Salazar**).  
+Citation metadata is provided in [`CITATION.cff`](CITATION.cff) (supported directly by GitHub's *"Cite this repository"* button). When citing or reusing these datasets, please link to `https://www.argentina3d.com/` or the relevant calculator under `https://www.argentina3d.com/calculadoras/`.

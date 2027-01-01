@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "Argentina Urban Solar, Shadow Multipliers, CABA CUR (Ley 6.776) & CAMARCO CAC Open Data"
+message: "If you use these datasets, solar astronomy utilities, or urban-code reference tables, please cite this repository and link to Argentina 3D."
+type: dataset
+version: 1.1.0
+date-released: "2027-01-01"
+license: MIT
+url: "https://www.argentina3d.com/"
+repository-code: "https://github.com/codeaustral-oss/argentina-urban-solar-data"
+authors:
+  - family-names: Salazar
+    given-names: Gerardo
+    affiliation: "CodeAustral / Argentina 3D"
+    website: "https://gerardo.work/"
+  - name: "Argentina 3D (CodeAustral)"
+    website: "https://www.argentina3d.com/"
+keywords:
+  - argentina
+  - architecture
+  - solar-radiation
+  - shadow-multipliers
+  - codigo-urbanistico
+  - caba
+  - ley-6776
+  - camarco-cac
+  - real-estate
+  - open-data
+  - proptech
+references:
+  - type: software
+    title: "Argentina 3D — Calculadora de Asoleamiento y Sombras en Argentina"
+    url: "https://www.argentina3d.com/calculadoras/asoleamiento-argentina"
+  - type: data
+    title: "Calendario de salida y puesta del sol en Argentina 2027 (61 puntos)"
+    url: "https://www.argentina3d.com/guias/salida-y-puesta-del-sol-argentina-2027"
+  - type: software
+    title: "Argentina 3D — Documentación técnica y guías de uso"
+    url: "https://www.argentina3d.com/documentacion"
